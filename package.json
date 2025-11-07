@@ -1,0 +1,23 @@
+{
+  "name": "mobile-mcp-drive-uploader",
+  "version": "1.0.0",
+  "description": "Automatically upload Mobile MCP screenshots to Google Drive",
+  "main": "upload_to_drive.js",
+  "scripts": {
+    "upload": "node cli.js",
+    "test": "node -e \"const u = require('./upload_to_drive'); console.log('Module loaded successfully')\""
+  },
+  "keywords": [
+    "google-drive",
+    "mobile",
+    "mcp",
+    "screenshots",
+    "upload"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^128.0.0"
+  }
+}
+
